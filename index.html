@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="TARZAN SURE 2+ODDS — football predictions, match analysis and results.">
+  <title>TARZAN SURE 2+ODDS 💯 | Football Predictions</title>
+  <style>
+    :root {
+      --bg: #090909;
+      --panel: #151515;
+      --panel-2: #1d1d1d;
+      --red: #ed2635;
+      --red-dark: #a91420;
+      --white: #f7f7f7;
+      --muted: #a6a6a6;
+      --line: #303030;
+      --green: #4bd18b;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--white);
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.5;
+    }
+    a { color: inherit; text-decoration: none; }
+    .container { width: min(1120px, calc(100% - 36px)); margin: 0 auto; }
+    header {
+      position: sticky; top: 0; z-index: 10;
+      background: rgba(9,9,9,.94); backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--line);
+    }
+    .nav { min-height: 72px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+    .brand { font-weight: 900; letter-spacing: .3px; font-size: 19px; }
+    .brand span { color: var(--red); }
+    nav { display: flex; gap: 22px; align-items: center; }
+    nav a { color: #ddd; font-size: 14px; }
+    nav a:hover { color: var(--red); }
+    .menu-button { display: none; border: 1px solid var(--line); color: white; background: var(--panel); padding: 9px 12px; border-radius: 8px; }
+    .hero {
+      padding: 76px 0 64px;
+      background: radial-gradient(ellipse at 85% 10%, rgba(237,38,53,.22), transparent 38%),
+                  linear-gradient(135deg, #101010, #090909 65%);
+      border-bottom: 1px solid var(--line);
+    }
+    .eyebrow { color: #ff737d; font-size: 12px; font-weight: 800; letter-spacing: 2px; text-transform: uppercase; }
+    h1 { font-size: clamp(38px, 7vw, 68px); line-height: 1.02; margin: 14px 0; max-width: 760px; }
+    h1 span { color: var(--red); }
+    .hero p { color: #c2c2c2; max-width: 610px; font-size: 17px; }
+    .actions { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 28px; }
+    .btn { display: inline-flex; align-items: center; justify-content: center; padding: 12px 18px; border-radius: 8px; font-weight: 800; font-size: 14px; border: 1px solid var(--red); }
+    .btn-primary { background: var(--red); color: white; }
+    .btn-secondary { color: white; background: transparent; }
+    .btn:hover { transform: translateY(-1px); }
+    .notice { color: var(--muted); font-size: 12px; margin-top: 18px; }
+    section { padding: 54px 0; }
+    .section-head { display: flex; justify-content: space-between; align-items: end; gap: 20px; margin-bottom: 22px; }
+    h2 { margin: 0; font-size: clamp(25px, 4vw, 34px); }
+    .section-head p { color: var(--muted); margin: 6px 0 0; font-size: 14px; }
+    .tag { display: inline-block; color: #ff9aa1; background: rgba(237,38,53,.12); border: 1px solid rgba(237,38,53,.35); padding: 5px 9px; border-radius: 999px; font-size: 11px; font-weight: 800; text-transform: uppercase; }
+    .filters { display: flex; gap: 8px; flex-wrap: wrap; margin: 0 0 18px; }
+    .filter { border: 1px solid var(--line); background: var(--panel); color: #ddd; padding: 8px 13px; border-radius: 999px; cursor: pointer; }
+    .filter.active { background: var(--red); border-color: var(--red); color: white; }
+    .matches { display: grid; grid-template-columns: repeat(3, 1fr); gap: 15px; }
+    .match-card, .info-card { background: var(--panel); border: 1px solid var(--line); border-radius: 13px; padding: 18px; }
+    .match-top { display: flex; justify-content: space-between; align-items: center; gap: 10px; color: var(--muted); font-size: 12px; }
+    .teams { margin: 20px 0; font-size: 17px; font-weight: 800; }
+    .teams div + div { margin-top: 7px; }
+    .pick { border-top: 1px solid var(--line); padding-top: 13px; display: flex; justify-content: space-between; gap: 10px; font-size: 13px; }
+    .pick strong { color: var(--green); }
+    .sample { color: #ffb4b9; font-size: 11px; margin-top: 12px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 15px; }
+    .info-card h3 { margin: 10px 0 6px; }
+    .info-card p { margin: 0; color: var(--muted); font-size: 14px; }
+    .icon { width: 34px; height: 34px; display: grid; place-items: center; background: rgba(237,38,53,.15); color: #ff7d86; border-radius: 9px; font-weight: 900; }
+    .results-empty { background: var(--panel); border: 1px dashed #454545; border-radius: 12px; padding: 25px; color: var(--muted); text-align: center; }
+    .contact { background: #151010; border-top: 1px solid #3b2022; border-bottom: 1px solid #3b2022; }
+    footer { padding: 26px 0; color: var(--muted); font-size: 12px; }
+    footer .foot { display: flex; justify-content: space-between; gap: 15px; flex-wrap: wrap; }
+    @media (max-width: 760px) {
+      .nav { min-height: 64px; }
+      .menu-button { display: inline-block; }
+      nav { display: none; position: absolute; top: 64px; left: 0; right: 0; padding: 16px 20px 20px; background: #101010; border-bottom: 1px solid var(--line); flex-direction: column; align-items: flex-start; }
+      nav.open { display: flex; }
+      .hero { padding: 58px 0 48px; }
+      .matches, .grid-3 { grid-template-columns: 1fr; }
+      .section-head { align-items: flex-start; flex-direction: column; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="#home">TARZAN <span>SURE 2+ODDS 💯</span></a>
+      <button class="menu-button" id="menuButton" aria-label="Open navigation" aria-expanded="false">Menu ☰</button>
+      <nav id="mainNav">
+        <a href="#home">Home</a>
+        <a href="#predictions">Predictions</a>
+        <a href="#features">Our platform</a>
+        <a href="#results">Results</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container">
+        <div class="eyebrow">Football insight • Match analysis • Daily tips</div>
+        <h1>Think smart.<br><span>Read the game.</span></h1>
+        <p>Welcome to TARZAN SURE 2+ODDS 💯 — a home for football predictions, match insights and transparent results.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="#predictions">View predictions</a>
+          <a class="btn btn-secondary" href="#features">Explore the platform</a>
+        </div>
+        <div class="notice">Predictions are opinions, not guarantees. Bet responsibly and only with money you can afford to lose.</div>
+      </div>
+    </section>
+
+    <section id="predictions">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="tag">Demo content</span>
+            <h2 style="margin-top:10px">Featured predictions</h2>
+            <p>Example cards to show how your match tips will look.</p>
+          </div>
+          <span class="tag">Sample only — not live fixtures</span>
+        </div>
+        <div class="filters" aria-label="Prediction filters">
+          <button class="filter active" data-filter="all">All tips</button>
+          <button class="filter" data-filter="1x2">1X2</button>
+          <button class="filter" data-filter="goals">Goals</button>
+          <button class="filter" data-filter="btts">BTTS</button>
+        </div>
+        <div class="matches" id="matchList">
+          <article class="match-card" data-market="1x2">
+            <div class="match-top"><span>Example League</span><span>Demo fixture</span></div>
+            <div class="teams"><div>Team A</div><div>Team B</div></div>
+            <div class="pick"><span>Market: 1X2</span><strong>Home win</strong></div>
+            <div class="sample">Illustrative selection — replace with researched tip.</div>
+          </article>
+          <article class="match-card" data-market="goals">
+            <div class="match-top"><span>Example League</span><span>Demo fixture</span></div>
+            <div class="teams"><div>Team C</div><div>Team D</div></div>
+            <div class="pick"><span>Market: Goals</span><strong>Over 1.5</strong></div>
+            <div class="sample">Illustrative selection — replace with researched tip.</div>
+          </article>
+          <article class="match-card" data-market="btts">
+            <div class="match-top"><span>Example League</span><span>Demo fixture</span></div>
+            <div class="teams"><div>Team E</div><div>Team F</div></div>
+            <div class="pick"><span>Market: BTTS</span><strong>Yes</strong></div>
+            <div class="sample">Illustrative selection — replace with researched tip.</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="features">
+      <div class="container">
+        <div class="section-head">
+          <div><h2>Built for football fans</h2><p>The sections we can expand as we develop your website.</p></div>
+        </div>
+        <div class="grid-3">
+          <article class="info-card"><div class="icon">01</div><h3>Daily predictions</h3><p>Publish match picks with markets, odds, reasoning and the date posted.</p></article>
+          <article class="info-card"><div class="icon">02</div><h3>Accumulator ideas</h3><p>Group selections into clearly labelled multiples, with risk explained.</p></article>
+          <article class="info-card"><div class="icon">03</div><h3>Transparent results</h3><p>Record every posted tip as won, lost or void. Never hide losing picks.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="results">
+      <div class="container">
+        <div class="section-head"><div><h2>Recent results</h2><p>We will add verified results here as you publish predictions.</p></div></div>
+        <div class="results-empty">No results published yet. Your real results will appear here.</div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="container">
+        <span class="tag">Stay connected</span>
+        <h2 style="margin-top:12px">Follow TARZAN SURE 2+ODDS</h2>
+        <p style="color:#c2c2c2;max-width:600px">Your WhatsApp link and social media pages can be added here in the next step.</p>
+        <a class="btn btn-primary" href="mailto:hello@example.com">Contact us</a>
+        <div class="notice">This is a temporary demo contact address. Replace it with your real contact details before publishing.</div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container foot">
+      <span>© <span id="year"></span> TARZAN SURE 2+ODDS 💯</span>
+      <span>For information and entertainment. No guaranteed outcomes.</span>
+    </div>
+  </footer>
+
+  <script>
+    const menuButton = document.getElementById('menuButton');
+    const mainNav = document.getElementById('mainNav');
+    menuButton.addEventListener('click', () => {
+      const isOpen = mainNav.classList.toggle('open');
+      menuButton.setAttribute('aria-expanded', String(isOpen));
+    });
+    mainNav.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
+      mainNav.classList.remove('open');
+      menuButton.setAttribute('aria-expanded', 'false');
+    }));
+    document.querySelectorAll('.filter').forEach(button => {
+      button.addEventListener('click', () => {
+        document.querySelectorAll('.filter').forEach(item => item.classList.remove('active'));
+        button.classList.add('active');
+        const selected = button.dataset.filter;
+        document.querySelectorAll('.match-card').forEach(card => {
+          card.hidden = selected !== 'all' && card.dataset.market !== selected;
+        });
+      });
+    });
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
